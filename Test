@@ -1,46 +1,70 @@
 {
   "cookies": [
     {
-      "domain": ".zee5.com",
+      "domain": "www.zee5.com",
       "name": "xaccesstoken",
       "path": "/",
       "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwbGF0Zm9ybV9jb2RlIjoiV2ViQCQhdDM4NzEyIiwiaXNzdWVkQXQiOiIyMDI1LTA5LTEwVDExOjQ3OjM3LjY2MloiLCJwcm9kdWN0X2NvZGUiOiJ6ZWU1QDk3NSIsInR0bCI6ODY0MDAwMDAsImlhdCI6MTc1NzUwNDg1N30.rWcEF38IESTo5hesVZYqMni2JaV5U_edDNIggpl-ILI"
     },
     {
-      "domain": ".zee5.com",
-      "name": "refreshToken",
+      "domain": "www.zee5.com",
+      "name": "_cnv_ses.60de",
       "path": "/",
-      "value": "4859d0cbc61d8cb658d245be93f670a66c56f44d7457abe1b820381050b70f91"
+      "value": "*"
     },
     {
-      "domain": ".zee5.com",
-      "name": "isUserActive",
-      "path": "/",
-      "value": "yes"
-    },
-    {
-      "domain": ".zee5.com",
-      "name": "user-type",
-      "path": "/",
-      "value": "register"
-    },
-    {
-      "domain": ".zee5.com",
-      "name": "state",
-      "path": "/",
-      "value": "UP"
-    },
-    {
-      "domain": ".zee5.com",
+      "domain": "www.zee5.com",
       "name": "country",
       "path": "/",
       "value": "IN"
     },
     {
-      "domain": ".zee5.com",
+      "domain": "www.zee5.com",
       "name": "display-language",
       "path": "/",
       "value": "en"
+    },
+    {
+      "domain": "www.zee5.com",
+      "name": "user-type",
+      "path": "/",
+      "value": "register"
+    },
+    {
+      "domain": "www.zee5.com",
+      "name": "content-language",
+      "path": "/",
+      "value": "te"
+    },
+    {
+      "domain": "www.zee5.com",
+      "name": "state",
+      "path": "/",
+      "value": "UP"
+    },
+    {
+      "domain": "www.zee5.com",
+      "name": "userTypeLaunchApi",
+      "path": "/",
+      "value": "REG"
+    },
+    {
+      "domain": "www.zee5.com",
+      "name": "isUserActive",
+      "path": "/",
+      "value": "yes"
+    },
+    {
+      "domain": "www.zee5.com",
+      "name": "refreshToken",
+      "path": "/",
+      "value": "d72a752d63f491910a4284e2f984b8ef4ce9f35e34b6134956bc709f512c4f61"
+    },
+    {
+      "domain": "www.zee5.com",
+      "name": "_cnv_id.60de",
+      "path": "/",
+      "value": "a47839cf-f4fd-4ed5-bbf9-465e78a5039b.1757540217.1.1757543319..962b18fd-d690-4c0d-b481-925ec99d9119..."
     }
   ]
 }
